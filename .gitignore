@@ -1,0 +1,104 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually contains pyc files and executables
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# FastAPI-related
+# (If using Uvicorn logs or reload scripts)
+*.log
+
+# Pydantic cache
+__pydantic__/  # for pydantic v2
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Bandit
+bandit.yaml
+
+# Docker
+*.pid
+*.pid.lock
+docker-compose.override.yml
+
+# macOS
+.DS_Store
+
+# Editor backups
+*~ 
+*.swp
+*.swo
+
+# Jupyter (if applicable)
+.ipynb_checkpoints/
+
+# SQLite (if used)
+*.sqlite3
+*.db
+
+# Local config
+config.local.*

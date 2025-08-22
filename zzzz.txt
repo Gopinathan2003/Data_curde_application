@@ -1,0 +1,18 @@
+python-multipart libary requirements in this project ?????
+
+Database ???
+
+
+models ???
+    LargeBinary
+
+
+schemas ???
+    data: List[dict[str,Any]]
+    
+    data: List[List[Optional[str]]]
+
+
+crud.py ???
+    Session ??
+    
